@@ -5,8 +5,7 @@ class Solution:
         for i in range(len(compare)):
             for str in strs[1:]:
                 if i==len(str) or str[i]!=compare[i]:
-                    
                     return tostring
-            tostring=tostring+compare[i]
+            tostring+=compare[i]
 
         return tostring
