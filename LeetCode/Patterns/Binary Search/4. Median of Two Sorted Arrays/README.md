@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/median-of-two-sorted-arrays/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-C++-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Array, Binary Search, Divide and Conquer
 
 ### 🚀 Performance
-- **Runtime:** 6 ms
-- **Memory:** 95.3 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
