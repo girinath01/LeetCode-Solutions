@@ -2,14 +2,14 @@
 
 🔗 [Problem Link](https://leetcode.com/problems/integer-to-roman/)
 
-![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
+![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-Python-blue)
 
 ### 💡 Tags
 Hash Table, Math, String
 
 ### 🚀 Performance
-- **Runtime:** 9 ms
-- **Memory:** 12.1 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
