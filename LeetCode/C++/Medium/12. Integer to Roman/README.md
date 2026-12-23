@@ -8,7 +8,7 @@
 Hash Table, Math, String
 
 ### 🚀 Performance
-- **Runtime:** 12 ms
+- **Runtime:** 9 ms
 - **Memory:** 12.1 MB
 
 ---
